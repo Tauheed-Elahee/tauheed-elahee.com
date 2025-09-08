@@ -1,6 +1,6 @@
 +++
-title = 'About [tauheed-elahee.ca]'
-summary = 'How to interpret this website [ [tauheed-elahee.ca](https:tauheed-elahee.ca) ]'
+title = 'About [tauheed-elahee.com]'
+summary = 'How to interpret this website [ [tauheed-elahee.com](https:tauheed-elahee.com) ]'
 +++
 ## Puprose of This Website
 The main website has a single purpose.
