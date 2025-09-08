@@ -2,9 +2,6 @@
 title = 'About [tauheed-elahee.ca]'
 summary = 'How to interpret this website [ [tauheed-elahee.ca](https:tauheed-elahee.ca) ]'
 +++
-## Note
-Trying new web layout and style. Testing before transfering all content to new layout. Send comments to [website@tauheed-elahee.com](mailto:website@tauheed-elahee.com).
-
 ## Puprose of This Website
 The main website has a single purpose.
 That purpose is to document my existance.
