@@ -1,0 +1,21 @@
+{{ define "page" }}
+  <center>
+      {{ .Summary }}
+  </center>
+  <hr>
+  <div style="text-align:justify">
+      {{ .Content }}
+  </div>
+  <ul>
+    {{ range .RegularPages }}
+      <li>
+	      <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z05:00" }}">{{ .Date.Format "2006-01-02" }}</time> &ndash;
+	<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+	{{ with .Params.authors }}
+		by 
+		{{ delimit . ", " " and " }}
+	{{end}}
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}

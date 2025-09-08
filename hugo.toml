@@ -1,0 +1,53 @@
+baseURL = 'https://tauheed-elahee.com'
+languageCode = 'en-ca'
+title = 'Tauheed Elahee'
+
+copyright = '© 2024 Tauheed A Elahee'
+[params]
+  [params.author]
+    email = 'website@tauheed-elahee.com'
+    name = 'Tauheed A Elahee'
+
+[menu]
+  [[menu.home]]
+    name = 'Home'
+    pageRef = '/'
+  [[menu.main]]
+    name = 'About'
+    pageRef = '/about'
+  [[menu.main]]
+    name = 'Autobiography'
+    pageRef = '/autobiography'
+  [[menu.main]]
+    name = 'Blog'
+    pageRef = '/blog'
+  [[menu.main]]
+    name = 'Journal'
+    pageRef = '/journal'
+  [[menu.main]]
+    name = 'Notebook'
+    pageRef = '/notebook'
+  [[menu.main]]
+    name = 'Portfolio'
+    pageRef = '/portfolio'
+  [[menu.main]]
+    name = 'Quotes'
+    pageRef = '/quotes'
+  [[menu.main]]
+    name = 'Resume'
+    pageRef = '/resume'
+  [[menu.main]]
+    name = 'Support'
+    pageRef = '/support'
+  [[menu.footer]]
+    name = 'RSS'
+    pageRef = '/RSS'
+  [[menu.footer]]
+    name = 'Contact'
+    pageRef = '/contact'
+  [[menu.footer]]
+    name = 'Licence'
+    pageRef = 'licence_CC_BY-NC-SA_4-0.txt'
+  [[menu.footer]]
+    name = 'Sitemap'
+    pageRef = '/Sitemap'

@@ -1,0 +1,15 @@
+{{ define "page" }}
+<article>
+	<a href="{{ .CurrentSection.RelPermalink }}">Back to {{ .CurrentSection.Title }}</a>
+	<h1>{{ .Title }}</h1>
+	{{ .TableOfContents }}
+	{{ .Content }}
+	<p>Hello World!</p>
+	<ul>
+	{{ range .Site.Menus }}
+		<li>asdf</li><!-- <li><a href="{{ .URL }}">{{ .Name }}</a></li> -->
+	{{ end }}
+	</ul>
+	<p>Hello World!</p>
+</article>
+{{ end }}

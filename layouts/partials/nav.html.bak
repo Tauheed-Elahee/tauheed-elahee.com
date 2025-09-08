@@ -1,0 +1,55 @@
+<nav>
+	<p>
+                [
+                    <a href="./index.html">Home</a>
+                ]
+                &ensp;
+                <b>||</b>
+                &ensp;
+                [
+                    <a href="./about.html">About</a>
+                ]
+                &ensp;
+                [
+                    <a href="./about_me.html">Autobiography</a>
+                ]
+                &ensp;
+                [
+                    <a href="./blog.html">Blog</a>
+                ]
+                &ensp;
+                [
+                    <a href="./portfolio.html">Portfolio</a>
+                ]
+                &ensp;
+                [
+                    <a href="./quotes.html">Quotes</a>
+                ]
+                &ensp;
+                [
+                    <a href="./resume.html">Resume</a>
+                ]
+                &ensp;
+                [
+                    <a href="./support.html">Support</a>
+                ]
+                &ensp;
+                <b>||</b>
+                &ensp;
+                [
+                    <a href="./support.html">Changelog</a>
+                ]
+                &ensp;
+                [
+                    <a href="./support.html">Contact</a>
+                ]
+                &ensp;
+                [
+                    <a href="./support.html">License</a>
+                ]
+                &ensp;
+                [
+                    <a href="./support.html">Sitemap</a>
+                ]
+            </p>
+</nav>

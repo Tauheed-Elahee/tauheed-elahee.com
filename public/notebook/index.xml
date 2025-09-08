@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Notebook on Tauheed Elahee</title>
+    <link>https://tauheed-elahee.ca/notebook/</link>
+    <description>Recent content in Notebook on Tauheed Elahee</description>
+    <generator>Hugo</generator>
+    <language>en-ca</language>
+    <managingEditor>website@tauheed-elahee.com (Tauheed A Elahee)</managingEditor>
+    <webMaster>website@tauheed-elahee.com (Tauheed A Elahee)</webMaster>
+    <copyright>© 2024 Tauheed A Elahee</copyright>
+    <lastBuildDate></lastBuildDate>
+    <atom:link href="https://tauheed-elahee.ca/notebook/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

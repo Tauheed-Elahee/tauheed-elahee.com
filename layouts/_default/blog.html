@@ -1,0 +1,8 @@
+{{ define "page" }}
+<article>
+	<a href="{{ .CurrentSection.RelPermalink }}">Back to {{ .CurrentSection.Title }}</a>
+	<h1>{{ .Title }}</h1>
+	{{ .TableOfContents }}
+	{{ .Content }}
+</article>
+{{ end }}

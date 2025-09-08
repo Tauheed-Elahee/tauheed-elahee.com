@@ -1,0 +1,16 @@
+{{ define "page" }}
+<article lang="{{ .Params.Language }}">
+	<center>
+	    {{ .Summary }}.
+      <hr>
+    {{ .Date }}
+	</center>
+	<hr>
+	<div style="text-align:justify">
+    <a href="{{ .CurrentSection.RelPermalink }}"><< Back to {{ .CurrentSection.Title }}</a> 
+      <h2>Table of Contents</h2>
+	    {{ .TableOfContents }}
+	    {{ .Content }}
+	</div>
+</article>
+{{ end }}

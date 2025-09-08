@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en-ca">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" cotent="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <!-- Website information -->
+    <base href="{{ .Site.BaseURL }}" />
+
+    <!-- RSS feed -->
+    {{ with .OutputFormats.Get "rss" -}} {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }} {{ end }}
+
+    <!-- Favicon -->{{ $favicon := resources.Get "favicon.ico" }}
+    <link rel="icon" type="image/x-icon" href="{{ $favicon.Permalink }}">
+
+    <!-- Stylesheet -->{{ $style := resources.Get "style.css" }}
+    <link rel="stylesheet" type="text/css" href="{{ $style.Permalink }}">
+
+    <title>{{ or .Title .Site.Title }}</title>
+</head>
+<body>
+    {{ partial "header.html" . }}
+    <main style="text-align:justify">
+	{{ block "page" . }}{{ end }}
+    </main>
+    {{ partial "footer.html" . }}
+</body>
+</html>

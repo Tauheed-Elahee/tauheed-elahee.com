@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog on Tauheed Elahee</title>
+    <link>https://tauheed-elahee.ca/blog/</link>
+    <description>Recent content in Blog on Tauheed Elahee</description>
+    <generator>Hugo</generator>
+    <language>en-ca</language>
+    <managingEditor>website@tauheed-elahee.com (Tauheed A Elahee)</managingEditor>
+    <webMaster>website@tauheed-elahee.com (Tauheed A Elahee)</webMaster>
+    <copyright>© 2024 Tauheed A Elahee</copyright>
+    <lastBuildDate>Sun, 27 Apr 2025 18:11:51 -0400</lastBuildDate>
+    <atom:link href="https://tauheed-elahee.ca/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Click Subscribe | click-subscribe.com</title>
+      <link>https://tauheed-elahee.ca/blog/click-subscribe/</link>
+      <pubDate>Sun, 27 Apr 2025 18:11:51 -0400</pubDate><author>website@tauheed-elahee.com (Tauheed A Elahee)</author>
+      <guid>https://tauheed-elahee.ca/blog/click-subscribe/</guid>
+      <description>I have this domain set up to donate to YouTubers.&#xA;This is because whenever YouTubers say &amp;ldquo;Click Subscribe&amp;rdquo; the subscribe button lights up in a rainbow to hint at viewers to click subscribe.&#xA;I made my Patreon username into click-subscribe so that when YouTubers say the name the subscribe button lights up.</description>
+    </item>
+    <item>
+      <title>Joining BlueSky</title>
+      <link>https://tauheed-elahee.ca/blog/joining-bluesky/</link>
+      <pubDate>Sat, 23 Nov 2024 17:22:50 -0500</pubDate><author>website@tauheed-elahee.com (Tauheed A Elahee)</author>
+      <guid>https://tauheed-elahee.ca/blog/joining-bluesky/</guid>
+      <description>Today, I joined the BlueSky social media network.&#xA;My handle on BlueSky is @tauheed-elahee.com&#xA;I joined BlueSky because it is the only widely adopted social media network that is open source, private and self-hostable. All other social media accounts that claim to be me are fake. I have had other people make social media accounts with my details in order to convince me to use social media.&#xA;I have set up a BlueSky Personal Data Server (PDS) so that I own all my data and thus not rely on unpaid corporate services.</description>
+    </item>
+    <item>
+      <title>Something New</title>
+      <link>https://tauheed-elahee.ca/blog/something-new/</link>
+      <pubDate>Sat, 09 Nov 2024 16:15:22 -0500</pubDate><author>website@tauheed-elahee.com (Tauheed A Elahee)</author>
+      <guid>https://tauheed-elahee.ca/blog/something-new/</guid>
+      <description>Hello World!</description>
+    </item>
+  </channel>
+</rss>

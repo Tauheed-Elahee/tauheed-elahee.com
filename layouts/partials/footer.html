@@ -1,0 +1,18 @@
+{{ $licence := resources.Get "licence_CC_BY-NC-SA_4-0.txt" }}
+<footer>
+	<center>
+		<hr>
+		{{ range .Site.Menus.footer }}&ensp;[ <a href="{{ .URL }}">{{ .Name }}</a> ]{{ end }}
+		<hr>
+		<p>
+      All content on this website [ <a href="{{ .Site.BaseURL }}">{{  .Site.BaseURL  }}</a> ] © {{ now.Year }} C.E. by <a href="{{ .Site.BaseURL }}">Tauheed A Elahee</a> is licensed under
+		<br>
+		<a href="{{ $licence.Permalink }}">Attribution-NonCommercial-ShareAlike 4.0 International</a>
+		<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt="">
+		<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt="">
+		<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt="">
+		<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt="">
+		</p>
+		<hr>
+	</center>
+</footer>
