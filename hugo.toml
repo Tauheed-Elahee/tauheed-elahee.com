@@ -2,7 +2,7 @@ baseURL = 'https://tauheed-elahee.com'
 languageCode = 'en-ca'
 title = 'Tauheed Elahee'
 
-copyright = '© 2024 Tauheed A Elahee'
+copyright = '© 2025 Tauheed A Elahee'
 [params]
   [params.author]
     email = 'website@tauheed-elahee.com'
@@ -47,7 +47,7 @@ copyright = '© 2024 Tauheed A Elahee'
     pageRef = '/contact'
   [[menu.footer]]
     name = 'Licence'
-    pageRef = 'licence_CC_BY-NC-SA_4-0.txt'
+    pageRef = '/licence_CC_BY-NC-SA_4-0.txt'
   [[menu.footer]]
     name = 'Sitemap'
     pageRef = '/Sitemap'
