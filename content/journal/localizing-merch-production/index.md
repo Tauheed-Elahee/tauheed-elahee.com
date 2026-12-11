@@ -2,9 +2,9 @@
 title = 'Localizing Print-on-Demand'
 summary = 'Localizing print-on-demand to strengthen the local economy'
 date = 2025-09-18T18:19:53-04:00
-lastmod: :fileModTime
+lastmod = ":fileModTime"
 layout = 'article'
-draft = falsUpgrade your email with Stalwart.e
+draft = false
 +++
 
 ## UPDATE
