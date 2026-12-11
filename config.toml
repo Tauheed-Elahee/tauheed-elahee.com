@@ -1,0 +1,2 @@
+[frontmatter]
+lastmod = ["lastmod", ":fileModTime", ":git", "date", "publishDate"]

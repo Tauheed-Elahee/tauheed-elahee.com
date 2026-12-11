@@ -2,9 +2,18 @@
 title = 'Localizing Print-on-Demand'
 summary = 'Localizing print-on-demand to strengthen the local economy'
 date = 2025-09-18T18:19:53-04:00
+lastmod: :fileModTime
 layout = 'article'
-draft = false
+draft = falsUpgrade your email with Stalwart.e
 +++
+
+## UPDATE
+
+As of today, Friday, December 11, 2026, I am no longer persuing this idea.
+I have been, for the last six months, putting my time and energy into a different project.
+It will be announced in 2027, hopefully by February 2027.
+
+It is possible that another person may go on and develop this idea.
 
 ## Introduction
 
